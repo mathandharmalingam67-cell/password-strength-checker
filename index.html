@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Strength Checker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Password Strength Checker</h2>
+        <p class="subtitle">Check your password security or generate a strong one</p>
+
+        <div class="input-group">
+            <input type="password" id="passwordInput" placeholder="Enter your password..." oninput="checkPassword()">
+            <button type="button" id="toggleBtn" onclick="togglePassword()">Show</button>
+        </div>
+
+        <!-- Strength Bar -->
+        <div class="meter-bg">
+            <div id="strengthBar" class="meter-fill"></div>
+        </div>
+
+        <p id="statusText" class="status">Enter a password to check</p>
+
+        <!-- Feedback List -->
+        <ul id="feedbackList" class="feedback"></ul>
+
+        <!-- Generate & Copy Buttons -->
+        <div class="actions">
+            <button type="button" class="btn-generate" onclick="suggestPassword()">Generate Strong Password</button>
+            <button type="button" class="btn-copy" onclick="copyPassword()">Copy</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
